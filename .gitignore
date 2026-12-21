@@ -2,3 +2,9 @@ node_modules/
 package-lock.json
 .DS_Store
 *.log
+
+# Kedi Hava widgets: keep the source, not the checker's pictures, pages and sample replies
+kedi-hava-*/*
+!kedi-hava-*/widget.js
+!kedi-hava-*/widget.json
+!kedi-hava-*/look.json
