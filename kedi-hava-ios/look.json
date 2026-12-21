@@ -1,0 +1,15 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "current temperature with °C/°F, weather condition in words, a cat drawn in an outfit that matches the weather (raincoat+umbrella in rain, scarf+beanie in cold, sunglasses in heat, pajamas+nightcap at night), the cat's short tip, today's high/low, next hours",
+  "asked": "an animated cat that dresses for the weather, moves and gives the info",
+  "theme": true,
+  "build": "weather",
+  "things": ["cat sitting on a windowsill", "umbrella", "scarf and beanie", "sunglasses", "sky color by hour", "hourly forecast strip"],
+  "ideas": [
+    {"name": "Cat under the sky", "body": "flat sky-tone ground that follows weather and hour, a flat cat drawn from circles and paths sits at bottom right in its outfit, the temperature big at top left", "holds": "ground color = day/night and weather, outfit = condition, big number = temperature, speech line = cat's tip", "detail": "no scenery, no clouds texture; outfit pieces are 2 to 3 flat shapes", "own": true, "ground": "#4BA3E3 sky day, #2D3E66 rain, #8FA9C4 cloudy, #F2A541 hot, dark twin #152238", "type": "rounded", "rows": "hour, weather icon, temperature in one line", "fit": 5},
+    {"name": "Thermometer cat", "body": "a tall rounded bar at the left fills to the temperature, the cat sits beside it in its outfit", "holds": "bar fill = temperature on a -10..40 scale, cat outfit = condition", "detail": "no ticks except low and high", "own": false, "ground": "#FFF6EC, #F28C38, #3B2F2A, dark twin #1E1A17", "type": "rounded", "rows": "hour and temperature", "fit": 3},
+    {"name": "Cat and the hours", "body": "cat at left, a row of 5 hourly chips at right on a soft band", "holds": "chips = next hours, cat = now", "detail": "no hero card", "own": false, "ground": "#EAF4FB, #1F6FB2, #0E2A44, dark twin #0F1C2A", "type": "default", "rows": "chip with hour over icon over temp", "fit": 4},
+    {"name": "Plain card", "body": "white card, big temperature in ink, condition in gray, a small cat icon in accent", "holds": "number = temperature, icon = condition", "detail": "no drawing", "own": false, "ground": "#FFFFFF, #1C1C1E, #8E8E93, #2F80ED, dark twin #1C1C1E", "type": "default", "rows": "hour, icon, temperature", "fit": 4, "calm": true}
+  ]
+}

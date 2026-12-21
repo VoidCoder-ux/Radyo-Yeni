@@ -1,0 +1,16 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "Antalya: current temperature with °C/°F, weather condition in words, a cat drawn in an outfit that matches the weather (raincoat+umbrella in rain, scarf+beanie in cold, sunglasses in heat, nightcap at night), the cat's short tip, today's high/low, next hours, next days",
+  "asked": "an animated cat that dresses for the weather, moves and gives the info",
+  "theme": "a cat that dresses for the weather",
+  "manner": null,
+  "play": "character",
+  "build": "weather",
+  "ideas": [
+    {"name": "Cat under the sky", "body": "flat sky-tone ground by weather and hour, a flat cat beside the temperature, a speech bubble with its tip", "move": "symbol", "holds": "ground = day/night and weather, outfit = condition, number = temperature, bubble = cat's tip", "own": true, "ground": "#1769D2 clear day, #376CB4 cloudy, #2C4A8C rain, #1D2870 night; dark twins #0E3566, #1C3760, #18284F, #141C4F", "rows": "hour over icon over temperature", "fit": 5},
+    {"name": "Thermometer cat", "body": "a tall bar fills to the temperature, the cat sits beside it", "move": "level", "holds": "bar = temperature on -10..40, cat = condition", "own": false, "ground": "#FFF6EC, #F28C38, #3B2F2A, dark #1E1A17", "rows": "hour and temperature", "fit": 3},
+    {"name": "Cat and the hours", "body": "cat at the start, 5 hour columns at the end", "move": "split", "holds": "columns = next hours, cat = now", "own": false, "ground": "#EAF4FB, #1F6FB2, #0E2A44, dark #0F1C2A", "rows": "hour over icon over temperature", "fit": 4},
+    {"name": "Plain card", "body": "type alone in 1 box, big temperature, a small cat icon", "move": "digits", "holds": "number = temperature", "own": false, "ground": "#FFFFFF, #1C1C1E, #8E8E93, #2F80ED, dark #1C1C1E", "rows": "hour, icon, temperature", "fit": 3, "calm": true}
+  ]
+}
